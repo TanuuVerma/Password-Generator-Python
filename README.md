@@ -12,4 +12,4 @@ A simple Python command-line application that generates a strong random password
 
 ## ▶ How to Run
 ```bash
-python password_generator.py
+python password.py
